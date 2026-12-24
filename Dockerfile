@@ -12,7 +12,7 @@
 #   docker run -d -p 3000:3000 --env-file .env -e TRANSPORT=http servicenow-mcp
 
 # Pinned upstream version; bumped automatically by .github/workflows/update-nowaikit.yml
-ARG NOWAIKIT_VERSION=5.2.0
+ARG NOWAIKIT_VERSION=5.3.0
 
 # ---------- builder ----------
 FROM node:26-alpine AS builder
